@@ -1,0 +1,21 @@
+{
+  "name": "Shriradhakrishnasharnam Informatics",
+  "short_name": "SRK Informatics",
+  "description": "Official root organization portal for Shriradhakrishnasharnam Informatics — 8 open-source, offline-first, trilingual digital utilities rooted in Indian precision and modern engineering.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF6F0",
+  "theme_color": "#D84315",
+  "lang": "en",
+  "categories": ["productivity", "education", "utilities"],
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

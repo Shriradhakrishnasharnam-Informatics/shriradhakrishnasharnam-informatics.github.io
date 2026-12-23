@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<!--
+ * Shriradhakrishnasharnam Informatics — Shri Software Ecosystem
+ * Copyright (C) 2026 B. R. Shriradhakrishnasharnam / Shriradhakrishnasharnam Informatics
+ *
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
+-->
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#D84315">
+  <title>Shriradhakrishnasharnam Informatics — Official Portal</title>
+  <meta name="description" content="Official portal for Shriradhakrishnasharnam Informatics — 8 open-source, offline-first, ad-free, trilingual (Hindi, English, Sanskrit) software initiatives under GNU AGPLv3.">
+  <meta property="og:title" content="Shriradhakrishnasharnam Informatics — Official Portal">
+  <meta property="og:description" content="शुद्धं, सुलभं, सर्वोपयोगि — Eight open-source, privacy-first, offline-capable initiatives rooted in Indian precision and modern engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shriradhakrishnasharnam-informatics.github.io/">
+  <meta property="og:site_name" content="Shriradhakrishnasharnam Informatics">
+  <link rel="canonical" href="https://shriradhakrishnasharnam-informatics.github.io/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" href="./favicon.svg">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="top-ribbon" aria-hidden="true"></div>
+
+  <!-- 1. Sticky Navigation Bar & Trilingual Controls -->
+  <header class="site-header" role="banner">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="Shriradhakrishnasharnam Informatics">
+        <img src="./favicon.svg" alt="श्री" width="38" height="38">
+        <span class="brand-text">
+          <span class="brand-name brand-name-full" data-i18n="orgName">Shriradhakrishnasharnam Informatics</span>
+          <span class="brand-name brand-name-short" data-i18n="orgNameShort">SRK Informatics</span>
+          <span class="brand-sub" data-i18n="orgTag">Open-Source Digital Initiative</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a>
+        <a href="#charter" data-i18n="navArchitecture">Architecture</a>
+        <a href="#governance" data-i18n="navGovernance">Governance &amp; Licensing</a>
+        <a href="#support" data-i18n="navSupport">Support (Dakshina)</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="sa">संस्कृतम्</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeCycleBtn" data-i18n-title="themeTitle" aria-label="Cycle color theme">
+          <span id="themeIconHost"></span>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menuToggleBtn" aria-expanded="false" aria-controls="mobileDrawer" data-i18n-title="menuTitle" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a>
+      <a href="#charter" data-i18n="navArchitecture">Architecture</a>
+      <a href="#governance" data-i18n="navGovernance">Governance &amp; Licensing</a>
+      <a href="#support" data-i18n="navSupport">Support (Dakshina)</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. Hero Section -->
+    <section class="hero" aria-label="Hero">
+      <div class="container hero-inner">
+        <img src="./favicon.svg" alt="श्री" class="hero-emblem" width="72" height="72">
+        <p class="sacred-greeting" data-i18n="greeting">Jai Shri Radha Krishna</p>
+        <p class="hero-motto" data-i18n="motto">शुद्धं, सुलभं, सर्वोपयोगि</p>
+        <h1 data-i18n="heroTitle">Pure, Accessible, Open-Source Software for Everyday Life</h1>
+        <p class="hero-mission" data-i18n="heroMission">
+          Shriradhakrishnasharnam Informatics is an independent, non-profit open-source software initiative rooted in Indian precision and modern engineering. We build calm, offline-first, ad-free tools that honor your privacy, language, and digital sovereignty.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://shriradhakrishnasharnam-informatics.github.io/shri-sarvam/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/></svg>
+            <span data-i18n="ctaLaunchSarvam">Launch Shri Sarvam Super-App</span>
+          </a>
+          <a class="btn btn-indigo" href="https://github.com/Shriradhakrishnasharnam-Informatics" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            <span data-i18n="ctaExploreOrg">Explore GitHub Organization</span>
+          </a>
+          <button type="button" class="btn" id="portalInstallBtn" hidden data-i18n="installBtn">Install Portal App</button>
+        </div>
+
+        <div class="trust-strip" role="list">
+          <div class="trust-item" role="listitem">
+            <span class="trust-value" data-i18n="trust1Val">8 Initiatives</span>
+            <span class="trust-label" data-i18n="trust1Lbl">Open-Source Repositories</span>
+          </div>
+          <div class="trust-item" role="listitem">
+            <span class="trust-value" data-i18n="trust2Val">100% Offline-First</span>
+            <span class="trust-label" data-i18n="trust2Lbl">Installable PWAs</span>
+          </div>
+          <div class="trust-item" role="listitem">
+            <span class="trust-value" data-i18n="trust3Val">0 Ads / 0 Trackers</span>
+            <span class="trust-label" data-i18n="trust3Lbl">Strict Privacy Standard</span>
+          </div>
+          <div class="trust-item" role="listitem">
+            <span class="trust-value" data-i18n="trust4Val">हिन्दी | EN | संस्कृतम्</span>
+            <span class="trust-label" data-i18n="trust4Lbl">Native Trilingual UI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive "Shri" Ecosystem Directory (All 8 Flagship Projects) -->
+    <section id="ecosystem" class="section" aria-labelledby="ecoHeading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="ecoEyebrow">Flagship Suite</span>
+          <h2 id="ecoHeading" data-i18n="ecoTitle">The Shri Ecosystem Directory</h2>
+          <p data-i18n="ecoSubtitle">Eight focused, open-source initiatives designed to work cleanly offline across smartphones, 12-inch tablets, and desktops.</p>
+        </div>
+
+        <div class="directory-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true" data-i18n="filterAll">All</button>
+            <button type="button" class="filter-pill" data-filter="super-app" aria-pressed="false" data-i18n="filterSuper">Super-App</button>
+            <button type="button" class="filter-pill" data-filter="daily" aria-pressed="false" data-i18n="filterDaily">Daily &amp; Education</button>
+            <button type="button" class="filter-pill" data-filter="productivity" aria-pressed="false" data-i18n="filterProd">Productivity &amp; Finance</button>
+            <button type="button" class="filter-pill" data-filter="health" aria-pressed="false" data-i18n="filterHealth">Health</button>
+            <button type="button" class="filter-pill" data-filter="systems" aria-pressed="false" data-i18n="filterSystems">Systems &amp; Browser</button>
+          </div>
+
+          <div class="search-box" role="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="directorySearch" class="search-input" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="Search projects, features, or repo slug...">
+          </div>
+        </div>
+
+        <div id="ecosystemGrid" class="ecosystem-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 4. Engineering & Privacy Charter -->
+    <section id="charter" class="section section-alt" aria-labelledby="charterHeading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="charterEyebrow">Engineering &amp; Privacy Charter</span>
+          <h2 id="charterHeading" data-i18n="charterTitle">Built for Trust, Longevity &amp; Accessibility</h2>
+          <p data-i18n="charterSubtitle">Every repository in the organization follows four non-negotiable engineering standards.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </span>
+            <h3 data-i18n="p1Title">Local-First Storage &amp; Backups</h3>
+            <p data-i18n="p1Desc">Personal notes, records, and media stay inside on-device IndexedDB storage with 1-tap portable JSON backup and restore.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <h3 data-i18n="p2Title">Zero Ads &amp; Zero Telemetry</h3>
+            <p data-i18n="p2Desc">No advertising networks, no behavioral analytics, no hidden tracking pixels, and zero mandatory login walls on first open.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+            </span>
+            <h3 data-i18n="p3Title">Trilingual Devanagari Clarity</h3>
+            <p data-i18n="p3Desc">Carefully rendered with Noto Serif &amp; Noto Sans Devanagari without matra clipping—including high-contrast Grayscale reading mode.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </span>
+            <h3 data-i18n="p4Title">Publicly Auditable Open Source</h3>
+            <p data-i18n="p4Desc">Transparent client-side architecture under GNU AGPLv3 that anyone can inspect, audit, self-host, or improve.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Open-Source Governance, Licensing & Trademark Hub -->
+    <section id="governance" class="section" aria-labelledby="govHeading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="govEyebrow">Governance &amp; Legal Framework</span>
+          <h2 id="govHeading" data-i18n="govTitle">Licensing, Dual-Licensing &amp; Trademarks</h2>
+          <p data-i18n="govSubtitle">Clear, durable open-source licensing that protects both user freedom and the integrity of our brand.</p>
+        </div>
+
+        <div class="gov-grid">
+          <article class="gov-card">
+            <h3 data-i18n="gov1Title">GNU AGPLv3 Open-Source License</h3>
+            <p data-i18n="gov1Desc">All repositories are licensed under GNU Affero General Public License v3.0 (or later). Any modified network deployment must provide complete Corresponding Source under GNU AGPLv3.</p>
+            <a href="https://www.gnu.org/licenses/agpl-3.0.en.html" target="_blank" rel="noopener noreferrer" data-i18n="gov1Link">Read Official GNU AGPLv3 Text</a>
+          </article>
+
+          <article class="gov-card">
+            <h3 data-i18n="gov2Title">Commercial Dual-Licensing</h3>
+            <p data-i18n="gov2Desc">Organizations seeking to embed or distribute our source code in closed-source, proprietary, or commercial products without AGPLv3 copyleft obligations may request a written commercial license.</p>
+            <a href="./NOTICE.md" target="_blank" rel="noopener noreferrer" data-i18n="gov2Link">View NOTICE.md Details</a>
+          </article>
+
+          <article class="gov-card">
+            <h3 data-i18n="gov3Title">Section 7(e) Trademark Reservation</h3>
+            <p data-i18n="gov3Desc">Pursuant to AGPLv3 Section 7(e), trademark rights for &ldquo;Shriradhakrishnasharnam Informatics&rdquo;, all &ldquo;Shri&rdquo; product names, and the Devanagari &ldquo;श्री&rdquo; emblem remain exclusively reserved.</p>
+            <a href="./NOTICE.md" target="_blank" rel="noopener noreferrer" data-i18n="gov3Link">Review Trademark Notice</a>
+          </article>
+        </div>
+
+        <div class="gov-links-strip">
+          <a class="gov-link-tile" href="https://github.com/Shriradhakrishnasharnam-Informatics/.github/blob/main/CLA.md" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="linkCla">Contributor License Agreement (CLA.md)</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="gov-link-tile" href="https://github.com/Shriradhakrishnasharnam-Informatics" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="linkOrg">Organization Profile</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="gov-link-tile" href="https://github.com/Shriradhakrishnasharnam/Shriradhakrishnasharnam/discussions" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="linkDisc">Community Discussions</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="gov-link-tile" href="https://github.com/Shriradhakrishnasharnam" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="linkFounder">Founder Profile</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Voluntary Support (Dakshina) & Community -->
+    <section id="support" class="section section-alt" aria-labelledby="supportHeading">
+      <div class="container">
+        <div class="support-panel">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="section-eyebrow" data-i18n="supportEyebrow">Voluntary Support (Dakshina)</span>
+            <h2 id="supportHeading" data-i18n="supportTitle">Sustain Open Knowledge &amp; Privacy-First Tools</h2>
+            <p data-i18n="supportDesc">All Shri applications remain free of ads and paywalls. Voluntary Dakshina directly supports open Spiritual Knowledge System research, privacy-respecting digital utilities, and non-profit community software initiatives. Zero third-party tracking scripts are loaded on this portal.</p>
+          </div>
+
+          <div class="support-buttons">
+            <a class="btn btn-primary" href="https://github.com/sponsors/Shriradhakrishnasharnam" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <span data-i18n="btnSponsors">GitHub Sponsors</span>
+            </a>
+            <a class="btn" href="https://www.buymeacoffee.com/Shriradhakrishn" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="btnCoffee">Buy Me a Coffee</span>
+            </a>
+            <a class="btn" href="https://www.paypal.com/paypalme/Shriradhakrishnasrnm" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="btnPaypal">PayPal</span>
+            </a>
+            <a class="btn btn-indigo" href="https://github.com/Shriradhakrishnasharnam/Shriradhakrishnasharnam/discussions" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="btnDiscuss">GitHub Discussions</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Footer with Trilingual Attribution & GNU AGPLv3 Source Link -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="./favicon.svg" alt="श्री" width="34" height="34">
+            <strong style="font-family:var(--font-serif);font-size:1.05rem;" data-i18n="orgName">Shriradhakrishnasharnam Informatics</strong>
+          </div>
+          <div class="footer-trilingual">
+            <span data-i18n="footerAttrEn">A Shriradhakrishnasharnam Informatics Initiative</span>
+            <span data-i18n="footerAttrHi">श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम</span>
+            <span data-i18n="footerAttrSa">श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span>
+          </div>
+        </div>
+
+        <nav class="footer-links" aria-label="Legal and source links">
+          <a href="https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishnasharnam-informatics.github.io" target="_blank" rel="noopener noreferrer" data-i18n="footerSource">Source Code (GNU AGPLv3)</a>
+          <a href="./LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footerLicense">LICENSE (AGPLv3)</a>
+          <a href="./NOTICE.md" target="_blank" rel="noopener noreferrer" data-i18n="footerNotice">NOTICE.md</a>
+          <a href="https://github.com/Shriradhakrishnasharnam-Informatics/.github/blob/main/CLA.md" target="_blank" rel="noopener noreferrer" data-i18n="footerCla">CLA.md</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">© 2026 B. R. Shriradhakrishnasharnam / Shriradhakrishnasharnam Informatics. All rights reserved.</span>
+        <span>शुद्धं, सुलभं, सर्वोपयोगि</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/i18n.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
