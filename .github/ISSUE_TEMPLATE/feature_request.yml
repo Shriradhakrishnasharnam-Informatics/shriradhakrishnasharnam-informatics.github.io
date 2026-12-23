@@ -1,0 +1,17 @@
+name: Feature Request
+description: Propose a new feature, Sanskrit/Hindi localization, or enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Description
+      description: Describe the feature or improvement clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Purpose & Benefit
+      description: How does this serve users, researchers, or seekers?
