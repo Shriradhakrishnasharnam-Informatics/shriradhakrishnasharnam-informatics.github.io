@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a bug or rendering issue in an app, extension, or repository
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Jai Shri Radha Krishna!** Thank you for reporting this issue so we can improve the project.
+  - type: input
+    id: project
+    attributes:
+      label: Project or Extension Name
+      placeholder: e.g., Shriradhakrishna Naam Jaap Sadhana, Web Privacy Defender
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clearly describe what happened and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open '...'
+        2. Tap or click '...'
+        3. Observe error
+  - type: input
+    id: environment
+    attributes:
+      label: Device & Browser
+      placeholder: e.g., Android / Firefox, Desktop / Chrome
