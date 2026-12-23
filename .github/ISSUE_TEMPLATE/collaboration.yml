@@ -1,0 +1,24 @@
+name: Research & Collaboration Inquiry
+description: Propose a collaboration in AI, Spiritual Knowledge Systems, or Sanskrit NLP
+title: "[Collaboration]: "
+labels: ["collaboration"]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Area of Collaboration
+      placeholder: e.g., Knowledge Graphs, Vedic Cosmology, Sanskrit NLP, Open-Source Dev
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal Summary
+      description: Share your background, concept, and how we can collaborate.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred Contact (GitHub / Email / LinkedIn / X)
+      placeholder: "@username or email"
