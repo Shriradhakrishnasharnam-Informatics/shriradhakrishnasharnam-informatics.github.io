@@ -36,7 +36,7 @@
 
 1. **Local-First Ownership:** Personal records live inside on-device IndexedDB storage with 1-tap JSON backups.
 2. **Zero Ads & Zero Telemetry:** No advertising SDKs, no third-party tracking scripts, and no mandatory login walls.
-3. **Trilingual Devanagari Accessibility:** Native `hi` / `en` / `sa` switching powered by `Noto Serif Devanagari` & `Noto Sans Devanagari` without matra clipping, plus Light, Dark, and high-contrast Grayscale reading modes across phones and 12-inch tablets.
+3. **Trilingual Devanagari Accessibility:** Native `hi` / `en` / `sa` switching powered by `Noto Serif Devanagari` & `Noto Sans Devanagari` without matra clipping, plus Light, Dark, and high-contrast Grayscale reading modes across Smartphone, Tablet, Chromebook, Googlebook, Laptop, Desktop & Cloud.
 4. **Publicly Auditable Open Source:** Every line of code is open for inspection, security review, and community improvement under GNU AGPLv3.
 
 ---

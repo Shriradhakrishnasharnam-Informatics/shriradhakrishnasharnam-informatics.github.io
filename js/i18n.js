@@ -146,7 +146,7 @@ window.PortalI18n = (() => {
 
       ecoEyebrow: 'Flagship Suite',
       ecoTitle: 'The Shri Ecosystem Directory',
-      ecoSubtitle: 'Eight focused, open-source initiatives designed to work cleanly offline across smartphones, 12-inch tablets, and desktops.',
+      ecoSubtitle: 'Eight focused, open-source initiatives designed to work cleanly offline across Smartphone, Tablet, Chromebook, Googlebook, Laptop, Desktop & Cloud.',
       filterAll: 'All',
       filterSuper: 'Super-App',
       filterDaily: 'Daily & Education',
@@ -233,7 +233,7 @@ window.PortalI18n = (() => {
 
       ecoEyebrow: 'प्रमुख श्रृंखला',
       ecoTitle: 'श्री इकोसिस्टम निर्देशिका',
-      ecoSubtitle: 'आठ केंद्रित, मुक्त-स्रोत अनुप्रयोग जो स्मार्टफोन, 12-इंच टैबलेट और डेस्कटॉप पर ऑफ़लाइन सहजता से चलते हैं।',
+      ecoSubtitle: 'आठ केंद्रित, मुक्त-स्रोत अनुप्रयोग जो स्मार्टफोन, टैबलेट, क्रोमबुक, गूगलबुक, लैपटॉप, डेस्कटॉप एवं क्लाउड पर ऑफ़लाइन सहजता से चलते हैं।',
       filterAll: 'सभी',
       filterSuper: 'सुपर-ऐप',
       filterDaily: 'दैनिक एवं शिक्षा',
@@ -320,7 +320,7 @@ window.PortalI18n = (() => {
 
       ecoEyebrow: 'प्रमुख-शृङ्खला',
       ecoTitle: 'श्री परिस्थितितन्त्र-निर्देशिका',
-      ecoSubtitle: 'अष्ट केन्द्रितानि मुक्तस्रोत-उपकरणानि यानि दूरभाषे, द्वादशाङ्गुल-फलके, सङ्गणके च ऑफ़लाइन प्रवर्तन्ते।',
+      ecoSubtitle: 'अष्ट केन्द्रितानि मुक्तस्रोत-उपकरणानि यानि स्मार्टफ़ोन्, टैब्लेट्, क्रोम्बुक्, गूगलबुक्, लैपटॉप्, डेस्कटॉप् तथा क्लाउड्-माध्यमेषु ऑफ़लाइन प्रवर्तन्ते।',
       filterAll: 'सर्वाणि',
       filterSuper: 'महा-अनुप्रयोगः',
       filterDaily: 'दैनन्दिनं शिक्षा च',

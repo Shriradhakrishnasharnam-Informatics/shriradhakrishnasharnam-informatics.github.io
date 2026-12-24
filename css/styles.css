@@ -76,7 +76,7 @@
   --shadow-lg: 0 22px 54px rgba(0, 0, 0, 0.62);
 }
 
-/* Grayscale High-Contrast Reading Mode (Smartphones & 12-inch Tablets) */
+/* Grayscale High-Contrast Reading Mode (Smartphone, Tablet, Chromebook, Googlebook, Laptop, Desktop & Cloud) */
 [data-theme="grayscale"] {
   filter: grayscale(100%) contrast(1.12);
   --vermilion: #111111;
